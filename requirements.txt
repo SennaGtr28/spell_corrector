@@ -1,0 +1,4 @@
+rapidfuzz
+pyphonetics
+tqdm
+python-Levenshtein  # uncomment if you installed it
